@@ -6,7 +6,7 @@ Cross-links PR pages between GitHub, Graphite, and Devin Review — each surface
 - **Graphite** (`app.graphite.com|dev/github/pr/*`): bottom-right pill with "Open in GitHub" + "Open in Devin"
 - **Devin Review** (`devinreview.com` / `app.devin.ai/review/*` / `*.devinenterprise.com/review/*`): bottom-right pill with "Open in GitHub" + "Open in Graphite"
 
-Dismiss hides the pill for 24 hours (stored in `chrome.storage.local`).
+Dismiss hides the pill until the page is reloaded.
 
 ## Install
 
